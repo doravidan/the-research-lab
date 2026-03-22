@@ -1,0 +1,29 @@
+{
+  "id": "autoresearch",
+  "name": "Auto Research",
+  "description": "A built-in project for continuously improving prompts, memory, ranking, and research heuristics through bounded experiments.",
+  "defaultSurface": "research routing",
+  "seedHypotheses": [
+    {
+      "title": "Improve ranking through cross-query breadth",
+      "surface": "ranking",
+      "hypothesis": "Cross-query breadth reduces noisy selections better than raw popularity sorting.",
+      "eval": "Manual review rejects fewer results after 5 comparative runs.",
+      "nextAction": "Run 5 bounded comparisons and log differences."
+    },
+    {
+      "title": "Tighten prompt iteration discipline",
+      "surface": "prompt",
+      "hypothesis": "A stricter bounded prompt loop produces more reliable prompt improvements than broad rewrite passes.",
+      "eval": "Human review prefers the bounded-loop version in 3/5 trials.",
+      "nextAction": "Create 3 prompt variants and compare outputs."
+    },
+    {
+      "title": "Improve memory usefulness rather than memory size",
+      "surface": "memory",
+      "hypothesis": "Memory selection rules that optimize retrieval usefulness outperform rules that simply retain more context.",
+      "eval": "Decision quality improves without increasing irrelevant recalled context.",
+      "nextAction": "Compare selective retrieval versus broad retrieval on the same tasks."
+    }
+  ]
+}

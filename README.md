@@ -32,8 +32,30 @@ The lab runs as a recurring cycle:
 ```bash
 git clone https://github.com/doravidan/the-research-lab.git
 cd the-research-lab
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
 cp research-lab/queue.example.json research-lab/queue.json
+make seed
+make serve
+```
 
+Then open:
+
+```text
+http://127.0.0.1:8000
+```
+
+The local dashboard lets you:
+- inspect the queue
+- run the loop
+- run the council
+- add hypotheses
+- keep / discard / archive experiments
+
+### CLI flow
+
+```bash
 # Add a hypothesis
 python3 scripts/research_lab_add.py \
   --title "Test a smaller retrieval context" \
@@ -99,11 +121,29 @@ Every step should run cleanly from cron, launchd, CI, or other job runners.
 ## Typical use cases
 
 - prompt or policy refinement
+- memory improvement loops
+- skill improvement loops
 - routing/scoring heuristics
 - literature review workflows
 - evaluation pipelines
 - repo / artifact research systems
 - reporting and synthesis loops
+
+## Built-in auto-research project
+
+The repo ships with a seedable `autoresearch` project in:
+- `research-lab/projects/autoresearch.json`
+
+It includes starter hypotheses for:
+- ranking improvements
+- prompt iteration discipline
+- memory usefulness over memory size
+
+Seed it with:
+
+```bash
+make seed
+```
 
 ## What this is not
 

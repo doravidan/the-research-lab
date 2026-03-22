@@ -117,3 +117,13 @@ Suggested cadence:
 - metrics adapters
 - promotion workflows
 - multi-role council
+- upstream project ingestion
+
+## 13. Reference live deployment
+A practical deployment should support:
+- queue seeding from one or more built-in projects
+- recurring loop execution
+- recurring council synthesis
+- operator-visible dashboard
+- explicit keep/discard/archive controls
+- local-first runtime with no mandatory external database

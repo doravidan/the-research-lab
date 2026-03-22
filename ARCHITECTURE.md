@@ -51,6 +51,7 @@ Tradeoffs:
 - council format
 - API/UI layer
 - storage backend
+- ingestion from upstream project pipelines
 
 ### Should remain constrained
 - experiment scope
