@@ -1,0 +1,32 @@
+{
+  "name": "The Research Lab",
+  "timezone": "UTC",
+  "experimentLoop": {
+    "enabled": true,
+    "recommendedEveryMinutes": 10,
+    "maxActiveExperiments": 3,
+    "maxIterationsPerExperiment": 8
+  },
+  "council": {
+    "enabled": true,
+    "recommendedRunsPerDay": 2,
+    "focus": [
+      "what changed",
+      "what worked",
+      "what failed",
+      "what to try next"
+    ]
+  },
+  "allowedSurfaces": [
+    "scripts",
+    "prompts",
+    "research routing",
+    "report formats",
+    "content scoring"
+  ],
+  "protectedSurfaces": [
+    "secrets",
+    "production credentials",
+    "broad destructive changes"
+  ]
+}

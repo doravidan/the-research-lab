@@ -1,0 +1,41 @@
+{
+  "updatedAt": "2026-01-15T12:00:00Z",
+  "items": [
+    {
+      "id": "exp-001",
+      "title": "Test smaller retrieval context",
+      "status": "active",
+      "surface": "retrieval",
+      "hypothesis": "A smaller context window improves synthesis quality by reducing distraction.",
+      "eval": "Human review should prefer the smaller-context output in 3/5 samples.",
+      "nextAction": "Run first bounded iteration and compare outputs.",
+      "iterations": 0,
+      "lastUpdated": "2026-01-15T12:00:00Z",
+      "decision": "pending"
+    },
+    {
+      "id": "exp-002",
+      "title": "Rank by cross-query breadth",
+      "status": "done",
+      "surface": "ranking",
+      "hypothesis": "Cross-query breadth improves selection quality compared with raw popularity sorting.",
+      "eval": "Manual review rejects fewer outputs.",
+      "nextAction": "Promote ranking rule into default selector.",
+      "iterations": 4,
+      "lastUpdated": "2026-01-15T13:00:00Z",
+      "decision": "keep"
+    },
+    {
+      "id": "exp-003",
+      "title": "Verbose council summaries",
+      "status": "archived",
+      "surface": "reporting",
+      "hypothesis": "Longer council summaries improve operator decisions.",
+      "eval": "Operators prefer the longer report format.",
+      "nextAction": "Archived due to weak signal and slower review time.",
+      "iterations": 3,
+      "lastUpdated": "2026-01-15T14:00:00Z",
+      "decision": "archive"
+    }
+  ]
+}

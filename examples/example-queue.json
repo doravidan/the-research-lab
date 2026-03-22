@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "exp-001",
+      "title": "Effect of batch size on training stability",
+      "hypothesis": "Doubling the batch size will reduce loss variance by 30% without increasing total training time.",
+      "status": "graduated",
+      "priority": 1,
+      "created_at": "2026-01-10T09:00:00Z",
+      "updated_at": "2026-01-12T15:30:00Z",
+      "tags": ["ml", "training", "optimization"],
+      "results": {
+        "summary": "Doubling batch size reduced loss variance by 35%. Training time increased by 8% due to memory overhead.",
+        "outcome": "success",
+        "data": {
+          "variance_reduction": 0.35,
+          "time_increase": 0.08
+        },
+        "completed_at": "2026-01-11T14:00:00Z"
+      },
+      "review": {
+        "score": 8,
+        "notes": "Clear result, well-controlled experiment. Minor concern about generalizability to other architectures.",
+        "recommendation": "graduate",
+        "reviewed_at": "2026-01-12T10:00:00Z"
+      },
+      "decision": "graduate",
+      "metadata": {}
+    },
+    {
+      "id": "exp-002",
+      "title": "Caching layer for repeated API calls",
+      "hypothesis": "Adding a local cache for API responses will reduce average latency by 60% for repeated queries.",
+      "status": "reviewed",
+      "priority": 2,
+      "created_at": "2026-01-13T10:00:00Z",
+      "updated_at": "2026-01-15T11:00:00Z",
+      "tags": ["infrastructure", "performance"],
+      "results": {
+        "summary": "Cache hit rate was 45%. Latency reduced by 40% overall, but only 70% for cache hits.",
+        "outcome": "partial",
+        "data": {
+          "cache_hit_rate": 0.45,
+          "latency_reduction_overall": 0.40,
+          "latency_reduction_hits": 0.70
+        },
+        "completed_at": "2026-01-14T16:00:00Z"
+      },
+      "review": {
+        "score": 5,
+        "notes": "Results are below the hypothesis target. Cache hit rate is lower than expected — query diversity is higher than assumed.",
+        "recommendation": "retry",
+        "reviewed_at": "2026-01-15T11:00:00Z"
+      },
+      "decision": null,
+      "metadata": {
+        "retry_suggestion": "Try a smarter cache key strategy that normalizes similar queries."
+      }
+    },
+    {
+      "id": "exp-003",
+      "title": "Markdown vs structured JSON for experiment logs",
+      "hypothesis": "Structured JSON logs will be easier to query programmatically while maintaining human readability.",
+      "status": "queued",
+      "priority": 3,
+      "created_at": "2026-01-16T08:00:00Z",
+      "updated_at": "2026-01-16T08:00:00Z",
+      "tags": ["tooling", "developer-experience"],
+      "results": null,
+      "review": null,
+      "decision": null,
+      "metadata": {}
+    }
+  ]
+}
